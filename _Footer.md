@@ -1,1 +1,1 @@
-## Greatest Baseball Team of All-Time = Boston Red Sox
+### Greatest Baseball Team of All-Time = Boston Red Sox
